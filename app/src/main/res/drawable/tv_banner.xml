@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep Obsidian Base -->
+    <path android:pathData="M0,0 L320,0 L320,180 L0,180 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="320"
+                android:endY="180"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF07080F" android:offset="0.0" />
+                <item android:color="#FF0E1122" android:offset="0.55" />
+                <item android:color="#FF161A36" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Indigo Glow Arc -->
+    <path
+        android:fillAlpha="0.22"
+        android:pathData="M210,90 m-110,0 a110,110 0 1,0 220,0 a110,110 0 1,0 -220,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="210"
+                android:centerY="90"
+                android:gradientRadius="110"
+                android:type="radial">
+                <item android:color="#FF6366F1" android:offset="0.0" />
+                <item android:color="#006366F1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Frosted Glass Card Frame -->
+    <path
+        android:fillColor="#18FFFFFF"
+        android:pathData="M24,24 L296,24 Q304,24 304,32 L304,148 Q304,156 296,156 L24,156 Q16,156 16,148 L16,32 Q16,24 24,24 Z"
+        android:strokeColor="#2EFFFFFF"
+        android:strokeWidth="1.2" />
+
+    <!-- Top Specular Sheen Hairline -->
+    <path
+        android:pathData="M28,24.8 L292,24.8"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="1" />
+
+    <!-- Play Prism Emblem -->
+    <path
+        android:pathData="M62,54 L120,90 L62,126 Z"
+        android:strokeColor="#FFA5B4FC"
+        android:strokeWidth="2.4">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="120"
+                android:endY="126"
+                android:startX="62"
+                android:startY="54"
+                android:type="linear">
+                <item android:color="#FF818CF8" android:offset="0.0" />
+                <item android:color="#FF6366F1" android:offset="0.55" />
+                <item android:color="#FF4338CA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Glass Prism Facet -->
+    <path
+        android:fillColor="#38FFFFFF"
+        android:pathData="M68,64 L106,90 L68,90 Z" />
+
+    <!-- Stylized Geometric Wordmark Bars (VESPER Cinema Emblem) -->
+    <!-- V -->
+    <path
+        android:pathData="M144,74 L154,106 L164,74"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <!-- E -->
+    <path
+        android:pathData="M188,74 L173,74 L173,106 L188,106 M173,90 L185,90"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <!-- S -->
+    <path
+        android:pathData="M214,76 C209,73 199,73 199,82 C199,89 214,89 214,98 C214,107 204,107 198,104"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2" />
+    <!-- P -->
+    <path
+        android:pathData="M226,106 L226,74 L238,74 C244,74 244,90 238,90 L226,90"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <!-- E -->
+    <path
+        android:pathData="M268,74 L254,74 L254,106 L268,106 M254,90 L265,90"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <!-- R -->
+    <path
+        android:pathData="M278,106 L278,74 L288,74 C293,74 293,88 288,88 L278,88 M285,88 L293,106"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+
+    <!-- Subtle Accent Underline -->
+    <path
+        android:pathData="M144,119 L212,119"
+        android:strokeColor="#FF6366F1"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+</vector>

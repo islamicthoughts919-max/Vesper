@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Vesper</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_library">My List</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_details">Details</string>
+    <string name="action_my_list">List</string>
+    <string name="action_in_list">Listed</string>
+    <string name="action_prev">Prev</string>
+    <string name="action_next">Next</string>
+    <string name="action_sources">Sources</string>
+    <string name="action_subs">Subs</string>
+    <string name="action_audio">Audio</string>
+    <string name="action_speed">Speed</string>
+    <string name="action_lock">Lock</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_save">Save</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_test">Test</string>
+    <string name="incognito_active">Incognito Active</string>
+    <string name="clear_history">Clear Watch History</string>
+</resources>

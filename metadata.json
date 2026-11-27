@@ -1,0 +1,6 @@
+{
+  "name": "Vesper",
+  "description": "Native Android & Android TV frosted-glass obsidian cinema streaming app with dual Stremio addon support and Media3 ExoPlayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
